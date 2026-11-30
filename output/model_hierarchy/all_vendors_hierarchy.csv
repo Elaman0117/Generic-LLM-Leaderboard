@@ -210,6 +210,7 @@ Kimi,Kimi,Tier 2 (Standard),Kimi K2.6,Kimi K2.6
 Kimi,Kimi,Tier 2 (Standard),Kimi K3,Kimi K3
 Kimi,Kimi,Tier 3 (Linear / Efficient),Kimi K2,Kimi Linear 48B A3B Instruct
 Korea Telecom,Mi,Tier 1 (Flagship / Large),2025-12,Mi:dm K 2.5 Pro / Mi:dm K 2.5 Pro Preview
+Korea Telecom,Mi,Tier 1 (Flagship / Large),2026-11,Mi:dm K 3.0 Pro
 KwaiKAT,KAT,Tier 1 (Flagship / Large),2025-11,KAT-Coder-Pro V1
 KwaiKAT,KAT,Tier 1 (Flagship / Large),2026-03,KAT-Coder-Pro V2
 LG AI Research,EXAONE,Tier 2 (Medium / MoE),2025-07,EXAONE 4.0 32B
@@ -398,6 +399,7 @@ SpaceXAI,Grok,Tier 2 (Fast / Mini),Grok 4.1,Grok 4.1 Fast
 SpaceXAI,Grok Build,Tier 1 (Agentic / Build),Grok Build 0.1,Grok Build 0.1 0616
 SpaceXAI,Grok Code,Tier 1 (Code Fast),Grok Code Fast 1,Grok Code Fast 1
 StepFun,Step,Tier 2 (Medium / MoE),2026-09,Step 5 Preview
+StepFun,Step,Tier 2 (Medium / MoE),2026-11,Step 5
 StepFun,Step,Tier 3 (Small / Fast),2026-01,Step3 VL 10B
 StepFun,Step,Tier 3 (Small / Fast),2026-02,Step 3.5 Flash
 StepFun,Step,Tier 3 (Small / Fast),2026-04,Step 3.5 Flash 2603
