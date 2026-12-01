@@ -3,12 +3,12 @@
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "description": "Average Cache Hit Rate across all model-agent combinations on the Artificial Analysis Coding Agents benchmark. Used by analyze.py as the global Cache Hit Rate in the per-request cost formula.",
     "methodology": "All model-agent combinations' `mean.cacheHitRate` values are extracted from the page's __next_f RSC payload. Valid (positive, finite) values are averaged into a single global Cache Hit Rate that is applied uniformly to every model in the leaderboard.",
-    "total_combinations": 66,
-    "valid_count": 66
+    "total_combinations": 68,
+    "valid_count": 68
   },
-  "cache_hit_rate": 0.9333755691832203,
-  "valid_count": 66,
-  "total_count": 66,
+  "cache_hit_rate": 0.9343094926798365,
+  "valid_count": 68,
+  "total_count": 68,
   "combinations": [
     {
       "agent": null,
@@ -641,7 +641,7 @@
       "agent": null,
       "model_slug": null,
       "display_label": null,
-      "cache_hit_rate": 0.957713979738909,
+      "cache_hit_rate": 0.95771397973891,
       "input_tokens": null,
       "cache_tokens": null,
       "cache_write_tokens": null,
@@ -685,6 +685,17 @@
       "agent": null,
       "model_slug": null,
       "display_label": null,
+      "cache_hit_rate": 0.963070104238401,
+      "input_tokens": null,
+      "cache_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 15223140.0042088
+    },
+    {
+      "agent": null,
+      "model_slug": null,
+      "display_label": null,
       "cache_hit_rate": 0.963181849585072,
       "input_tokens": null,
       "cache_tokens": null,
@@ -713,6 +724,17 @@
       "cache_write_tokens": null,
       "output_tokens": null,
       "total_tokens": 19965955.6950961
+    },
+    {
+      "agent": null,
+      "model_slug": null,
+      "display_label": null,
+      "cache_hit_rate": 0.967187831897946,
+      "input_tokens": null,
+      "cache_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 37384593.5024981
     },
     {
       "agent": null,

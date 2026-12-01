@@ -66,6 +66,7 @@ Allen Institute for AI,OLMo,Tier 2 (Medium / MoE),2026-01,Olmo 3.1 32B Instruct
 Allen Institute for AI,OLMo,Tier 3 (Small / Fast),2024-11,OLMo 2 7B
 Allen Institute for AI,OLMo,Tier 3 (Small / Fast),2025-11,Olmo 3 7B Think / Olmo 3 7B
 Allen Institute for AI,Tulu,Tier 1 (Flagship / Large),2025-01,Tulu3 405B
+Amazon,Amazon,Tier 2 (Medium / MoE),2026-12,Amazon Ergo
 Amazon,Nova,Tier 1 (Omni / Pro / Premier),Nova 1.0,Nova Pro / Nova Premier
 Amazon,Nova,Tier 1 (Omni / Pro / Premier),Nova 2.0,Nova 2.0 Pro Preview / Nova 2.0 Omni
 Amazon,Nova,Tier 2 (Lite),Nova 1.0,Nova Lite
@@ -309,7 +310,7 @@ NVIDIA,Nemotron,Tier 3 (Nano 9B / 3 Nano / Lightning),Nemotron 3,Nemotron 3 Nano
 NVIDIA,Nemotron,Tier 3 (Nano 9B / 3 Nano / Lightning),Nemotron 3.5,Nemotron 3.5 Lightning
 NVIDIA,Nemotron,Tier 4 (Nano 4B / E4B),Nemotron Llama 3.1,Llama 3.1 Nemotron Nano 4B v1.1
 NVIDIA,Nemotron,Tier 4 (Nano 4B / E4B),Nemotron 3,Nemotron 3 Nano 4B
-NVIDIA,Nemotron,Tier 4 (Nano 4B / E4B),Nemotron 3.5,Nemotron 3.5 Bolt E4B 4GB
+NVIDIA,Nemotron,Tier 4 (Nano 4B / E4B),Nemotron 3.5,Nemotron 3.5 Bolt E4B 4GB / Nemotron 3.5 Bolt E4B
 NVIDIA,Nemotron-VL,Tier 1 (VL / Omni),Nemotron 2,NVIDIA Nemotron Nano 12B v2 VL
 NVIDIA,Nemotron-VL,Tier 1 (VL / Omni),Nemotron 3,Nemotron 3 Nano Omni 30B A3B
 Nanbeige,Nanbeige,Tier 2 (Medium / MoE),2026-10,Nanbeige4.3-33B
