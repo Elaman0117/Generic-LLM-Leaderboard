@@ -22,6 +22,7 @@ Alibaba,Qwen,Tier 2 (Plus / Ultra MoE),Qwen 3.5,Qwen3.5 397B A17B
 Alibaba,Qwen,Tier 2 (Plus / Ultra MoE),Qwen 3.6,Qwen3.6 Plus
 Alibaba,Qwen,Tier 2 (Plus / Ultra MoE),Qwen 3.7,Qwen3.7 Plus
 Alibaba,Qwen,Tier 2 (Plus / Ultra MoE),Qwen 3.8,Qwen3.8 2.4T A95B / Qwen3.8-Flash-Next
+Alibaba,Qwen,Tier 2 (Plus / Ultra MoE),2026-12,Qwen4 35B A3B
 Alibaba,Qwen,Tier 3 (Dense Large: 110B-27B),Qwen 1,Qwen Chat 72B
 Alibaba,Qwen,Tier 3 (Dense Large: 110B-27B),Qwen 1.5,Qwen1.5 Chat 110B
 Alibaba,Qwen,Tier 3 (Dense Large: 110B-27B),Qwen 2,Qwen2 72B
@@ -366,6 +367,7 @@ OpenAI,o,Tier 2 (Standard),o3,o3
 OpenAI,o,Tier 3 (Mini),o1,o1-mini
 OpenAI,o,Tier 3 (Mini),o3,o3-mini
 OpenAI,o,Tier 3 (Mini),o4,o4-mini
+OpenBMB,MiniCPM,Tier 3 (Small / Fast),2026-12,MiniCPM5-15B-A2.5B
 OpenBMB,MiniCPM,Tier 4 (Compact / Nano),2026-05,MiniCPM-V 4.6 1.3B / MiniCPM5-1B
 OpenBMB,MiniCPM,Tier 4 (Compact / Nano),2026-09,MiniCPM5-2B
 OpenChat,OpenChat,Tier 2 (Medium / MoE),2023-12,OpenChat 3.5
@@ -411,6 +413,7 @@ TII UAE,Falcon,Tier 3 (Small / Fast),2026-01,Falcon-H1R-7B
 Tencent,Hy,Tier 2 (Medium / MoE),2026-04,Hy3-preview
 Tencent,Hy,Tier 2 (Medium / MoE),2026-07,Hy3
 Tencent,Hy,Tier 2 (Medium / MoE),2026-11,Tencent Hy4
+Tencent,Hy,Tier 3 (Small / Fast),2026-11,Tencent Hy4 Flash
 Thinking Machines,Inkling,Tier 2 (Medium / MoE),2026-07,Inkling
 Thinking Machines,Inkling,Tier 3 (Small / Fast),2026-07,Inkling Small
 Thinking Machines,Inkling,Tier 3 (Small / Fast),2026-11,Inkling 2 Small / Inkling 2 Mini
