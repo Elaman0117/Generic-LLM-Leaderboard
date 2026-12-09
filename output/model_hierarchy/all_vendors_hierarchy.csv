@@ -254,6 +254,7 @@ Meta,Muse,Tier 2 (Spark),Muse 1.0,Muse Spark / Muse Spark Open
 Meta,Muse,Tier 2 (Spark),Muse 1.1,Muse Spark 1.1
 Meta,Muse,Tier 2 (Spark),Muse 1.2,Muse Spark 1.2
 Meta,Muse,Tier 2 (Spark),Muse 1.3,Muse Spark 1.3
+Meta,Muse,Tier 2 (Spark),2026-12,Muse Ember 1.1
 Meta,Muse,Tier 3 (Ember),Muse 1.4,Muse Ember
 Meta,Muse,Tier 4 (Glimmer),Muse 1.0,Muse Glimmer
 Microsoft,Phi,Tier 1 (Standard: 14B),Phi-4,Phi-4
@@ -318,6 +319,7 @@ NVIDIA,Nemotron-VL,Tier 1 (VL / Omni),Nemotron 2,NVIDIA Nemotron Nano 12B v2 VL
 NVIDIA,Nemotron-VL,Tier 1 (VL / Omni),Nemotron 3,Nemotron 3 Nano Omni 30B A3B
 Nanbeige,Nanbeige,Tier 2 (Medium / MoE),2026-10,Nanbeige4.3-33B
 Nanbeige,Nanbeige,Tier 4 (Compact / Nano),2026-02,Nanbeige4.1-3B
+Nanbeige,Nanbeige,Tier 4 (Compact / Nano),2026-12,Nanbeige4.3-3B
 Naver,HyperCLOVA,Tier 2 (Medium / MoE),2025-12,HyperCLOVA X SEED Think (32B)
 Nex AGI,Nex,Tier 1 (Flagship / Large),2026-06,Nex-N2-Pro
 Nous Research,DeepHermes,Tier 2 (Medium / MoE),2025-03,DeepHermes 3 - Mistral 24B
@@ -427,6 +429,7 @@ Upstage,Solar,Tier 1 (Flagship / Large),2026-04,Solar Pro 3
 Upstage,Solar,Tier 1 (Flagship / Large),2026-08,Solar Pro 4 / Solar Open2 250B
 Upstage,Solar,Tier 3 (Small / Fast),2024-01,Solar Mini
 Upstage,Solar,Tier 3 (Small / Fast),2026-09,Solar Mini 4
+Upstage,Solar,Tier 3 (Small / Fast),2026-12,Solar Mini 4.5
 Xiaomi,MiMo,Tier 1 (Pro),MiMo V2,MiMo-V2-Pro
 Xiaomi,MiMo,Tier 1 (Pro),MiMo V2.5,MiMo-V2.5-Pro
 Xiaomi,MiMo,Tier 1 (Pro),MiMo V2.6,MiMo-V2.6-Pro
