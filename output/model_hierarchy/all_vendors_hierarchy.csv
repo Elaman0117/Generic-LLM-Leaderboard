@@ -330,7 +330,7 @@ Nous Research,Hermes,Tier 1 (Flagship / Large),2024-08,Hermes 3 - Llama-3.1 70B
 Nous Research,Hermes,Tier 1 (Flagship / Large),2025-08,Hermes 4 70B / Hermes 4 405B
 OpenAI,GPT,Tier 1 (Astra / Pro),GPT-5.4,GPT-5.4 Pro
 OpenAI,GPT,Tier 1 (Astra / Pro),GPT-5.5,GPT-5.5 Pro
-OpenAI,GPT,Tier 1 (Astra / Pro),GPT-6,GPT-6 Astra
+OpenAI,GPT,Tier 1 (Astra / Pro),GPT-6,GPT-6 Astra / GPT-6.3 Astra / GPT-6.3 Astra (persistent)
 OpenAI,GPT,Tier 1 (Astra / Pro),GPT-6.2,GPT-6.2 Astra / Astra for Law 6.2
 OpenAI,GPT,Tier 2 (Sol / Standard),GPT-3.5,GPT-3.5 Turbo / GPT-3.5 Turbo (0613)
 OpenAI,GPT,Tier 2 (Sol / Standard),GPT-4,GPT-4 / GPT-4 Turbo / GPT-4o (Aug) / GPT-4o (Mar) / GPT-4o (May) / GPT-4o (Nov) / GPT-4o Realtime (Dec)
@@ -382,6 +382,7 @@ Perplexity,Sonar,Tier 1 (Flagship / Large),2025-01,Sonar Pro / Sonar Reasoning P
 Perplexity,Sonar,Tier 2 (Medium / MoE),2025-01,Sonar / Sonar Reasoning
 Prime Intellect,INTELLECT,Tier 2 (Medium / MoE),2025-11,INTELLECT-3
 Reflection,Beam,Tier 2 (Medium / MoE),2026-10,Beam 1.0
+Reflection,Beam,Tier 2 (Medium / MoE),2026-12,Beam 2.0 (Pre-RL Checkpoint)
 Reka AI,Reka,Tier 3 (Small / Fast),2024-10,Reka Flash
 Reka AI,Reka,Tier 3 (Small / Fast),2025-03,Reka Flash 3
 SK Telecom,A.X,Tier 2 (Medium / MoE),2026-08,A.X-K2
