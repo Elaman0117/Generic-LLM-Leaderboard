@@ -102,7 +102,7 @@
 | `Mistral Small 3.2` | `Mistral Small 3.1` | 0.1708 | 0.2246 | -0.0538 | Rule 2: Series [Mistral - Mistral] tier [Tier 3 (Small / 7B)] Mistral v3.2 > Mistral v3.1 [matching thinking standard] |
 | `Muse Spark 1.1 (xhigh)` | `Muse Spark Open (xhigh)` | 0.5975 | 0.6495 | -0.0520 | Rule 2: Series [Meta - Muse] tier [Tier 2 (Spark)] Muse 1.1 > Muse 1.0 [matching thinking xhigh] |
 | `Mixtral 8x7B` | `Mistral Small (Sep)` | 0.0374 | 0.0779 | -0.0404 | Rule 1: Series [Mistral - Mistral] version [Mistral v1] Tier 2 (Medium) > Tier 3 (Small / 7B) [matching thinking standard] |
-| `Ling-3.2-air` | `Ling 3.1 Flash 1019` | 0.6596 | 0.6992 | -0.0396 | Rule 2: Series [InclusionAI - Ling] tier [Tier 3 (Flash)] 2025-01 > Ling 3.1 [matching thinking reasoning] |
+| `Ling-3.2-air` | `Ling 3.1 Flash 1019` | 0.6595 | 0.6992 | -0.0396 | Rule 2: Series [InclusionAI - Ling] tier [Tier 3 (Flash)] 2025-01 > Ling 3.1 [matching thinking reasoning] |
 | `Gemini 2.5 Flash (Apr) (non-reasoning)` | `Gemini 2.5 Flash-Lite (Sep) (non-reasoning)` | 0.1965 | 0.2341 | -0.0375 | Rule 1: Series [Google - Gemini] version [Gemini 2.5] Tier 3 (Flash) > Tier 4 (Flash-Lite / Nano) [matching thinking non-reasoning] |
 | `DeepSeek V4 Pro (max)` | `DeepSeek V4 Flash 0731 (max)` | 0.5810 | 0.6171 | -0.0361 | Rule 1: Series [DeepSeek - DeepSeek-V] version [DeepSeek V4] Tier 1 (Pro / Full) > Tier 2 (Flash) [matching thinking max] |
 | `Claude 4 Opus (non-reasoning)` | `Claude 4 Sonnet (non-reasoning)` | 0.2314 | 0.2646 | -0.0332 | Rule 1: Series [Anthropic - Claude] version [Claude 4] Tier 2 (Opus) > Tier 3 (Sonnet) [matching thinking non-reasoning] |
