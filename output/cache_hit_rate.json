@@ -569,7 +569,7 @@
       "cache_tokens": null,
       "cache_write_tokens": null,
       "output_tokens": null,
-      "total_tokens": 13206329.5936516
+      "total_tokens": 14561688.6903171
     },
     {
       "agent": null,
@@ -591,7 +591,7 @@
       "cache_tokens": null,
       "cache_write_tokens": null,
       "output_tokens": null,
-      "total_tokens": 14561688.6903171
+      "total_tokens": 13206329.5936516
     },
     {
       "agent": null,
@@ -729,7 +729,7 @@
       "agent": null,
       "model_slug": null,
       "display_label": null,
-      "cache_hit_rate": 0.957713979738909,
+      "cache_hit_rate": 0.95771397973891,
       "input_tokens": null,
       "cache_tokens": null,
       "cache_write_tokens": null,
