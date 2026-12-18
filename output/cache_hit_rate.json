@@ -3,68 +3,13 @@
     "source": "https://artificialanalysis.ai/agents/coding-agents",
     "description": "Average Cache Hit Rate across all model-agent combinations on the Artificial Analysis Coding Agents benchmark. Used by analyze.py as the global Cache Hit Rate in the per-request cost formula.",
     "methodology": "All model-agent combinations' `mean.cacheHitRate` values are extracted from the page's __next_f RSC payload. Valid (positive, finite) values are averaged into a single global Cache Hit Rate that is applied uniformly to every model in the leaderboard.",
-    "total_combinations": 83,
-    "valid_count": 83
+    "total_combinations": 91,
+    "valid_count": 91
   },
-  "cache_hit_rate": 0.9108769357935351,
-  "valid_count": 83,
-  "total_count": 83,
+  "cache_hit_rate": 0.9397353759530044,
+  "valid_count": 91,
+  "total_count": 91,
   "combinations": [
-    {
-      "agent": null,
-      "model_slug": null,
-      "display_label": null,
-      "cache_hit_rate": 0.224070848563647,
-      "input_tokens": null,
-      "cache_tokens": null,
-      "cache_write_tokens": null,
-      "output_tokens": null,
-      "total_tokens": 6577384.91364464
-    },
-    {
-      "agent": null,
-      "model_slug": null,
-      "display_label": null,
-      "cache_hit_rate": 0.336936118935022,
-      "input_tokens": null,
-      "cache_tokens": null,
-      "cache_write_tokens": null,
-      "output_tokens": null,
-      "total_tokens": 3492590.82121964
-    },
-    {
-      "agent": null,
-      "model_slug": null,
-      "display_label": null,
-      "cache_hit_rate": 0.461328243023593,
-      "input_tokens": null,
-      "cache_tokens": null,
-      "cache_write_tokens": null,
-      "output_tokens": null,
-      "total_tokens": 2098357.8492852
-    },
-    {
-      "agent": null,
-      "model_slug": null,
-      "display_label": null,
-      "cache_hit_rate": 0.662034300710229,
-      "input_tokens": null,
-      "cache_tokens": null,
-      "cache_write_tokens": null,
-      "output_tokens": null,
-      "total_tokens": 897324.402439697
-    },
-    {
-      "agent": null,
-      "model_slug": null,
-      "display_label": null,
-      "cache_hit_rate": 0.786198935743785,
-      "input_tokens": null,
-      "cache_tokens": null,
-      "cache_write_tokens": null,
-      "output_tokens": null,
-      "total_tokens": 354655.826005961
-    },
     {
       "agent": null,
       "model_slug": null,
@@ -212,6 +157,17 @@
       "agent": null,
       "model_slug": null,
       "display_label": null,
+      "cache_hit_rate": 0.910421288440047,
+      "input_tokens": null,
+      "cache_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 2489567.67288476
+    },
+    {
+      "agent": null,
+      "model_slug": null,
+      "display_label": null,
       "cache_hit_rate": 0.91676496421076,
       "input_tokens": null,
       "cache_tokens": null,
@@ -300,12 +256,34 @@
       "agent": null,
       "model_slug": null,
       "display_label": null,
+      "cache_hit_rate": 0.925139972424461,
+      "input_tokens": null,
+      "cache_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 16769147.4889486
+    },
+    {
+      "agent": null,
+      "model_slug": null,
+      "display_label": null,
       "cache_hit_rate": 0.927081670090333,
       "input_tokens": null,
       "cache_tokens": null,
       "cache_write_tokens": null,
       "output_tokens": null,
       "total_tokens": 4325533.06883038
+    },
+    {
+      "agent": null,
+      "model_slug": null,
+      "display_label": null,
+      "cache_hit_rate": 0.930156231835079,
+      "input_tokens": null,
+      "cache_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 7874354.61043228
     },
     {
       "agent": null,
@@ -350,6 +328,17 @@
       "cache_write_tokens": null,
       "output_tokens": null,
       "total_tokens": 24031073.667264
+    },
+    {
+      "agent": null,
+      "model_slug": null,
+      "display_label": null,
+      "cache_hit_rate": 0.934803155031101,
+      "input_tokens": null,
+      "cache_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 9314416.1702509
     },
     {
       "agent": null,
@@ -509,6 +498,17 @@
       "agent": null,
       "model_slug": null,
       "display_label": null,
+      "cache_hit_rate": 0.945999999999999,
+      "input_tokens": null,
+      "cache_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 354655.826005961
+    },
+    {
+      "agent": null,
+      "model_slug": null,
+      "display_label": null,
       "cache_hit_rate": 0.946447684658443,
       "input_tokens": null,
       "cache_tokens": null,
@@ -580,7 +580,7 @@
       "cache_tokens": null,
       "cache_write_tokens": null,
       "output_tokens": null,
-      "total_tokens": 14561688.6903171
+      "total_tokens": 13206329.5936516
     },
     {
       "agent": null,
@@ -602,7 +602,7 @@
       "cache_tokens": null,
       "cache_write_tokens": null,
       "output_tokens": null,
-      "total_tokens": 13206329.5936516
+      "total_tokens": 14561688.6903171
     },
     {
       "agent": null,
@@ -691,6 +691,17 @@
       "cache_write_tokens": null,
       "output_tokens": null,
       "total_tokens": 4665449.11941823
+    },
+    {
+      "agent": null,
+      "model_slug": null,
+      "display_label": null,
+      "cache_hit_rate": 0.953999999999998,
+      "input_tokens": null,
+      "cache_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 897324.402439697
     },
     {
       "agent": null,
@@ -839,6 +850,39 @@
       "agent": null,
       "model_slug": null,
       "display_label": null,
+      "cache_hit_rate": 0.963405622512236,
+      "input_tokens": null,
+      "cache_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 12925179.9775986
+    },
+    {
+      "agent": null,
+      "model_slug": null,
+      "display_label": null,
+      "cache_hit_rate": 0.965000000000002,
+      "input_tokens": null,
+      "cache_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 3492590.82121964
+    },
+    {
+      "agent": null,
+      "model_slug": null,
+      "display_label": null,
+      "cache_hit_rate": 0.965000000000002,
+      "input_tokens": null,
+      "cache_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 2098357.8492852
+    },
+    {
+      "agent": null,
+      "model_slug": null,
+      "display_label": null,
       "cache_hit_rate": 0.966480336308356,
       "input_tokens": null,
       "cache_tokens": null,
@@ -894,12 +938,56 @@
       "agent": null,
       "model_slug": null,
       "display_label": null,
+      "cache_hit_rate": 0.969093127018908,
+      "input_tokens": null,
+      "cache_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 7827465.84661127
+    },
+    {
+      "agent": null,
+      "model_slug": null,
+      "display_label": null,
+      "cache_hit_rate": 0.971,
+      "input_tokens": null,
+      "cache_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 6577384.91364464
+    },
+    {
+      "agent": null,
+      "model_slug": null,
+      "display_label": null,
       "cache_hit_rate": 0.971124062115633,
       "input_tokens": null,
       "cache_tokens": null,
       "cache_write_tokens": null,
       "output_tokens": null,
       "total_tokens": 15696555.7928478
+    },
+    {
+      "agent": null,
+      "model_slug": null,
+      "display_label": null,
+      "cache_hit_rate": 0.974828154335682,
+      "input_tokens": null,
+      "cache_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 17586943.347263
+    },
+    {
+      "agent": null,
+      "model_slug": null,
+      "display_label": null,
+      "cache_hit_rate": 0.974854436238749,
+      "input_tokens": null,
+      "cache_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens": null,
+      "total_tokens": 17374532.1448626
     },
     {
       "agent": null,

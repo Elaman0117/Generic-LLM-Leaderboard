@@ -297,6 +297,7 @@ Mistral,Mistral,Tier 3 (Small / 7B),Mistral v3,Mistral Small 3
 Mistral,Mistral,Tier 3 (Small / 7B),Mistral v3.1,Mistral Small 3.1
 Mistral,Mistral,Tier 3 (Small / 7B),Mistral v3.2,Mistral Small 3.2
 Mistral,Mistral,Tier 3 (Small / 7B),Mistral v4,Mistral Small 4
+Mistral,Mistral,Tier 3 (Small / 7B),2025-01,Mistral 5 Flash / Mistral 5 Nano
 Mistral,Saba,Tier 1 (24B),Saba 24B,Mistral Saba
 Motif Technologies,Motif,Tier 2 (Medium / MoE),2026-07,Motif 3 (Beta)
 Motif Technologies,Motif,Tier 2 (Medium / MoE),2026-08,Motif 3
@@ -423,6 +424,7 @@ Tencent,Hy,Tier 2 (Medium / MoE),2026-04,Hy3-preview
 Tencent,Hy,Tier 2 (Medium / MoE),2026-07,Hy3
 Tencent,Hy,Tier 2 (Medium / MoE),2026-11,Tencent Hy4
 Tencent,Hy,Tier 3 (Small / Fast),2026-11,Tencent Hy4 Flash
+Thinking Machines,Inkling,Tier 2 (Medium / MoE),2025-01,Inkling Interaction
 Thinking Machines,Inkling,Tier 2 (Medium / MoE),2026-07,Inkling
 Thinking Machines,Inkling,Tier 3 (Small / Fast),2026-07,Inkling Small
 Thinking Machines,Inkling,Tier 3 (Small / Fast),2026-11,Inkling 2 Small / Inkling 2 Mini
