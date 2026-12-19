@@ -147,6 +147,7 @@ Google,Gemini,Tier 2 (Pro),Gemini 3.0,Gemini 3 Pro Preview
 Google,Gemini,Tier 2 (Pro),Gemini 3.1,Gemini 3.1 Pro Preview
 Google,Gemini,Tier 2 (Pro),Gemini 4 Argon,Gemini 4 Argon
 Google,Gemini,Tier 2 (Pro),Gemini 4 Carbon,Gemini 4 Carbon
+Google,Gemini,Tier 2 (Pro),2025-01,Gemini Helium
 Google,Gemini,Tier 3 (Flash),Gemini 1.5,Gemini 1.5 Flash (May) / Gemini 1.5 Flash (Sep)
 Google,Gemini,Tier 3 (Flash),Gemini 2.0,Gemini 2.0 Flash / Gemini 2.0 Flash (exp) / Gemini 2.0 Flash Thinking exp. (Dec) / Gemini 2.0 Flash Thinking exp. (Jan)
 Google,Gemini,Tier 3 (Flash),Gemini 2.5,Gemini 2.5 Flash / Gemini 2.5 Flash (Apr) / Gemini 2.5 Flash (Sep)
@@ -258,6 +259,7 @@ Meta,Muse,Tier 2 (Spark),Muse 1.2,Muse Spark 1.2
 Meta,Muse,Tier 2 (Spark),Muse 1.3,Muse Spark 1.3
 Meta,Muse,Tier 2 (Spark),2026-12,Muse Ember 1.1
 Meta,Muse,Tier 3 (Ember),Muse 1.4,Muse Ember
+Meta,Muse,Tier 3 (Ember),2025-01,Muse Glimmer 1.5
 Meta,Muse,Tier 4 (Glimmer),Muse 1.0,Muse Glimmer
 Microsoft,MAI,Tier 2 (Medium / MoE),2026-11,MAI Code 2
 Microsoft,MAI,Tier 2 (Medium / MoE),2026-12,MAI Code 2.1
