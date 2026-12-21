@@ -51,7 +51,7 @@
 - **[PASS]** Gemini 4 Carbon (high) (0.9160) > Gemini 4 Carbon (medium) (0.9011) > Gemini 4 Carbon (low) (0.8697)
 - **[PASS]** Gemini 4 Carbon (high) (0.9160) > Gemini 4 Argon (high) (0.8794)
 - **[PASS]** Claude Fable 5.2 (max) (1.0000) > Claude Fable 5.1 (max) (0.8879) > Claude Fable 5 (0.7904)
-- **[PASS]** Claude Opus 5.5 (max) (0.9417) > Claude Opus 5.5 (xhigh) (0.9110) > Claude Opus 5.5 (high) (0.8669) > Claude Opus 5.5 (medium) (0.8476)
+- **[PASS]** Claude Opus 5.5 (max) (0.9417) > Claude Opus 5.5 (xhigh) (0.9111) > Claude Opus 5.5 (high) (0.8669) > Claude Opus 5.5 (medium) (0.8476)
 - **[PASS]** Grok 4.3 (high) (0.5582) > Grok 4.3 (medium) (0.5361)
 - **[PASS]** MiniMax-M2.7 (0.5321) > MiniMax-M2.5 (0.4738)
 
@@ -79,7 +79,7 @@
 | 18 | `GPT-6.2 Sol (xhigh)` | OpenAI | xhigh | **91.54** | 0.7819 | PURE-MAP |
 | 19 | `GPT-6.1 Sol (max)` | OpenAI | max | **91.54** | 0.8244 | PURE-MAP |
 | 20 | `Gemini 4 Neon (medium)` | Google | medium | **91.18** | 0.8216 | PURE-MAP |
-| 21 | `Claude Opus 5.5 (xhigh)` | Anthropic | xhigh | **91.10** | 0.8385 | PURE-MAP |
+| 21 | `Claude Opus 5.5 (xhigh)` | Anthropic | xhigh | **91.11** | 0.8385 | PURE-MAP |
 | 22 | `Claude Fable 5.2 (medium)` | Anthropic | medium | **91.09** | 0.8489 | PURE-MAP |
 | 23 | `Claude Sonnet 5.5 (max)` | Anthropic | max | **90.65** | 0.8321 | PURE-MAP |
 | 24 | `GPT-6.2 Sol (high)` | OpenAI | high | **90.56** | 0.7667 | PURE-MAP |
@@ -95,11 +95,11 @@
 | Higher Model | Lower Model | Score Higher | Score Lower | Diff | Reason |
 |---|---|---|---|---|---|
 | `GLM-5` | `GLM-5.4 (high)` | 0.5310 | 0.7418 | -0.2107 | Rule 1: Series [Z_AI - GLM] version [GLM-5] Tier 1 (Flagship / Pro) > Tier 2 (Turbo / Air) [matching thinking reasoning] |
-| `GLM-5` | `GLM-5.4 (low)` | 0.5310 | 0.7039 | -0.1729 | Rule 1: Series [Z_AI - GLM] version [GLM-5] Tier 1 (Flagship / Pro) > Tier 2 (Turbo / Air) [unmatched L:low < H:reasoning] |
+| `GLM-5` | `GLM-5.4 (low)` | 0.5310 | 0.7039 | -0.1728 | Rule 1: Series [Z_AI - GLM] version [GLM-5] Tier 1 (Flagship / Pro) > Tier 2 (Turbo / Air) [unmatched L:low < H:reasoning] |
 | `Gemini Helium (low)` | `Gemini 4 Carbon (low)` | 0.7573 | 0.8697 | -0.1124 | Rule 2: Series [Google - Gemini] tier [Tier 2 (Pro)] 2025-01 > Gemini 4 Carbon [matching thinking low] |
 | `Gemini Helium (medium)` | `Gemini 4 Carbon (medium)` | 0.8308 | 0.9011 | -0.0703 | Rule 2: Series [Google - Gemini] tier [Tier 2 (Pro)] 2025-01 > Gemini 4 Carbon [matching thinking medium] |
 | `GLM-5.2 (non-reasoning)` | `GLM-5.1 (non-reasoning)` | 0.3910 | 0.4540 | -0.0629 | Rule 2: Series [Z_AI - GLM] tier [Tier 1 (Flagship / Pro)] GLM-5.2 > GLM-5.1 [matching thinking non-reasoning] |
-| `Muse Spark 1.1 (xhigh)` | `Muse Spark Open (xhigh)` | 0.6352 | 0.6903 | -0.0552 | Rule 2: Series [Meta - Muse] tier [Tier 2 (Spark)] Muse 1.1 > Muse 1.0 [matching thinking xhigh] |
+| `Muse Spark 1.1 (xhigh)` | `Muse Spark Open (xhigh)` | 0.6352 | 0.6904 | -0.0552 | Rule 2: Series [Meta - Muse] tier [Tier 2 (Spark)] Muse 1.1 > Muse 1.0 [matching thinking xhigh] |
 | `Mistral Small 4 (non-reasoning)` | `Mistral Small 3.1` | 0.1679 | 0.2192 | -0.0513 | Rule 2: Series [Mistral - Mistral] tier [Tier 3 (Small / 7B)] Mistral v4 > Mistral v3.1 [matching thinking non-reasoning] |
 | `Mistral Small 3.2` | `Mistral Small 3.1` | 0.1688 | 0.2192 | -0.0503 | Rule 2: Series [Mistral - Mistral] tier [Tier 3 (Small / 7B)] Mistral v3.2 > Mistral v3.1 [matching thinking standard] |
 | `Ling-3.2-air` | `Ling 3.1 Flash 1019` | 0.6986 | 0.7449 | -0.0464 | Rule 2: Series [InclusionAI - Ling] tier [Tier 3 (Flash)] 2025-01 > Ling 3.1 [matching thinking reasoning] |
