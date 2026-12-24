@@ -85,6 +85,7 @@ Anthropic,Claude,Tier 2 (Opus),Claude 4.7,Claude Opus 4.7
 Anthropic,Claude,Tier 2 (Opus),Claude 4.8,Claude Opus 4.8
 Anthropic,Claude,Tier 2 (Opus),Claude 5,Claude Opus 5
 Anthropic,Claude,Tier 2 (Opus),Claude 5.5,Claude Opus 5.5
+Anthropic,Claude,Tier 2 (Opus),2025-01,Claude Sonnet 5.6 / Claude Opus 5.6
 Anthropic,Claude,Tier 3 (Sonnet),Claude 3,Claude 3 Sonnet
 Anthropic,Claude,Tier 3 (Sonnet),Claude 3.5,Claude 3.5 Sonnet (June) / Claude 3.5 Sonnet (Oct)
 Anthropic,Claude,Tier 3 (Sonnet),Claude 3.7,Claude 3.7 Sonnet
@@ -214,6 +215,7 @@ Kimi,Kimi,Tier 2 (Standard),Kimi K2.5,Kimi K2.5
 Kimi,Kimi,Tier 2 (Standard),Kimi K2.6,Kimi K2.6
 Kimi,Kimi,Tier 2 (Standard),Kimi K3,Kimi K3
 Kimi,Kimi,Tier 3 (Linear / Efficient),Kimi K2,Kimi Linear 48B A3B Instruct
+Kimi,Kimi,Tier 3 (Linear / Efficient),Kimi K3,Kimi K3.2 Flash
 Korea Telecom,Mi,Tier 1 (Flagship / Large),2025-12,Mi:dm K 2.5 Pro / Mi:dm K 2.5 Pro Preview
 Korea Telecom,Mi,Tier 1 (Flagship / Large),2026-11,Mi:dm K 3.0 Pro
 KwaiKAT,KAT,Tier 1 (Flagship / Large),2025-11,KAT-Coder-Pro V1
@@ -419,6 +421,7 @@ StepFun,Step,Tier 3 (Small / Fast),2026-01,Step3 VL 10B
 StepFun,Step,Tier 3 (Small / Fast),2026-02,Step 3.5 Flash
 StepFun,Step,Tier 3 (Small / Fast),2026-04,Step 3.5 Flash 2603
 StepFun,Step,Tier 3 (Small / Fast),2026-05,Step 3.7 Flash
+Subquadratic,SubQ,Tier 2 (Medium / MoE),2025-01,SubQ Savant 1.5
 Swiss AI Initiative,Apertus,Tier 1 (Flagship / Large),2025-09,Apertus 70B Instruct
 Swiss AI Initiative,Apertus,Tier 3 (Small / Fast),2025-09,Apertus 8B Instruct
 TII UAE,Falcon,Tier 3 (Small / Fast),2026-01,Falcon-H1R-7B
