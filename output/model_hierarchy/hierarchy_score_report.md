@@ -1,7 +1,7 @@
 # Model Hierarchy & Monotonic Scoring Diagnostic Report
 
-- **Total Evaluated Models**: 780 (Catalog Total: 826)
-- **Series Hierarchy Grids**: 104
+- **Total Evaluated Models**: 780 (Catalog Total: 827)
+- **Series Hierarchy Grids**: 105
 - **Benchmarks Mapped**: 38
 - **Primary Scoring Method**: Zero-Leakage Monotone Benchmark Mapping (`src/mapping.py`, ZERO Dykstra label-clamping)
 - **Strict Curve Monotonicity**: `True` (min slope `0.0500` >= `0.05`)

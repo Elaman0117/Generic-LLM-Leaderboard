@@ -1,8 +1,8 @@
 {
   "diagnostics": {
     "total_models": 780,
-    "catalog_total_models": 826,
-    "series_grids_count": 104,
+    "catalog_total_models": 827,
+    "series_grids_count": 105,
     "total_constraints": 3456,
     "rule_counts": {
       "rule1_tier": 631,
